@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5783675313029728595
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6671122843099564851}
+  m_Layer: 0
+  m_Name: nerv
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6671122843099564851
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5783675313029728595}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.6466613, y: 1.7941118, z: 10.619296}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6560826205788312064}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1013032490105467310
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6671122843099564851}
+    m_Modifications:
+    - target: {fileID: 26200073524470286, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_Name
+      value: NervousSystem22-55 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.19850826
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.5641118
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.15392399
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071067
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9c5cd4f53f573244b84c34bfd07fed1d, type: 3}
+--- !u!4 &6560826205788312064 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6125949937017185198, guid: 9c5cd4f53f573244b84c34bfd07fed1d,
+    type: 3}
+  m_PrefabInstance: {fileID: 1013032490105467310}
+  m_PrefabAsset: {fileID: 0}
